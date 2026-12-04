@@ -1,0 +1,136 @@
+{
+  "opis_skupa": {
+    "broj_transakcija": 284807,
+    "broj_prijevara": 492,
+    "broj_legitimnih": 284315,
+    "udio_prijevara_posto": 0.1727,
+    "omjer_neuravnotezenosti": 577.9,
+    "nedostajuce_vrijednosti": 0,
+    "duplikati": 1081
+  },
+  "podjela": {
+    "ucenje_n": 227845,
+    "ucenje_prijevare": 394,
+    "test_n": 56962,
+    "test_prijevare": 98
+  },
+  "sinteticki_podaci": false,
+  "postavke": {
+    "podaci": "creditcard.csv",
+    "izlaz": "rezultati",
+    "strategije": [
+      "tezine",
+      "smote"
+    ],
+    "modeli": [
+      "lr",
+      "dt",
+      "rf",
+      "xgb"
+    ],
+    "k": 5,
+    "n_iter": 12,
+    "n_boot": 200,
+    "seed": 42,
+    "n_jobs": -1,
+    "brzo": true,
+    "demo": false
+  },
+  "verzije": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.10.0"
+  },
+  "trajanje_s": 5875.3,
+  "modeli": {
+    "lr_tezine": {
+      "najbolji_parametri": {
+        "C": 100.0
+      },
+      "AP_unakrsna_validacija": 0.75691,
+      "F1_oof_pri_optimalnom_pragu": 0.8092,
+      "optimalni_prag": 1.0
+    },
+    "dt_tezine": {
+      "najbolji_parametri": {
+        "min_samples_leaf": 20,
+        "max_depth": 12,
+        "criterion": "gini",
+        "ccp_alpha": 0.0
+      },
+      "AP_unakrsna_validacija": 0.73881,
+      "F1_oof_pri_optimalnom_pragu": 0.81276,
+      "optimalni_prag": 0.998555
+    },
+    "rf_tezine": {
+      "najbolji_parametri": {
+        "n_estimators": 100,
+        "min_samples_leaf": 3,
+        "max_depth": null
+      },
+      "AP_unakrsna_validacija": 0.82659,
+      "F1_oof_pri_optimalnom_pragu": 0.82965,
+      "optimalni_prag": 0.269534
+    },
+    "xgb_tezine": {
+      "najbolji_parametri": {
+        "subsample": 0.8,
+        "reg_lambda": 5.0,
+        "n_estimators": 200,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "AP_unakrsna_validacija": 0.85085,
+      "F1_oof_pri_optimalnom_pragu": 0.8642,
+      "optimalni_prag": 0.925211
+    },
+    "lr_smote": {
+      "najbolji_parametri": {
+        "C": 1.0
+      },
+      "AP_unakrsna_validacija": 0.75889,
+      "F1_oof_pri_optimalnom_pragu": 0.78987,
+      "optimalni_prag": 0.969273
+    },
+    "dt_smote": {
+      "najbolji_parametri": {
+        "min_samples_leaf": 50,
+        "max_depth": null,
+        "criterion": "entropy",
+        "ccp_alpha": 0.0001
+      },
+      "AP_unakrsna_validacija": 0.74998,
+      "F1_oof_pri_optimalnom_pragu": 0.82008,
+      "optimalni_prag": 0.996468
+    },
+    "rf_smote": {
+      "najbolji_parametri": {
+        "n_estimators": 100,
+        "min_samples_leaf": 1,
+        "max_depth": 10
+      },
+      "AP_unakrsna_validacija": 0.84585,
+      "F1_oof_pri_optimalnom_pragu": 0.84311,
+      "optimalni_prag": 0.7198
+    },
+    "xgb_smote": {
+      "najbolji_parametri": {
+        "subsample": 0.8,
+        "reg_lambda": 5.0,
+        "n_estimators": 200,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "AP_unakrsna_validacija": 0.84962,
+      "F1_oof_pri_optimalnom_pragu": 0.85282,
+      "optimalni_prag": 0.857017
+    }
+  }
+}
