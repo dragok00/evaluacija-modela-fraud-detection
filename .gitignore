@@ -1,0 +1,13 @@
+# Podaci (preveliki, licenca Kaggle)
+data/*.csv
+creditcard.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Jupyter
+.ipynb_checkpoints/
+# Sustav
+.DS_Store
+Thumbs.db
