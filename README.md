@@ -32,4 +32,4 @@ Uspoređuju se logistička regresija, stablo odlučivanja, slučajne šume i XGB
 Rezultati u radu dobiveni su ovim postavkama u Google Colabu (oko 98 minuta).
 
 ## Autor
-[Ime i prezime], FSRE, 2026.
+Drago Kulaš, FSRE, 2026.
